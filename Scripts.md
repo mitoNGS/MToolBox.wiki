@@ -1,28 +1,16 @@
-###MTOOLBOX PROGRAMS OPTIONS
+###MTOOLBOX SCRIPTS
 
-Besides the mandatory ```-i``` option, the execution of MToolBox can be fine-tuned by tweaking parameters of the *mapExome.py* and *assembleMTgenome.py* scripts by running MToolBox as follows:
-```
-MToolBox.sh -i <config.sh> -m "<mapExome_options>" -a "<assembleMTgenome_options>"
-```
-**Most relevant options**:
+*MToolBox.sh* is the shell script invoking all the following programs:
 
-```-t``` (*mapExome.py*) to set the number of threads used by gsnap. Default is 8.
-
-```-t``` (*assembleMTgenome.py*) to set the minimum distance from the read end required to retain an indel for variant calling. Default is 5. Please note that only values >= 5 are allowed.
-
-```-z``` (*assembleMTgenome.py*) to set the minimum heteroplasmy threshold for variants to be reported in the FASTA consensus sequence. Default is 0.80.
-
-**For the full list of MToolBox options, please run as follows**:
-```
-MToolBox.sh -h
-```
-**For the full list of mapExome and assembleMTgenome options, please run as follows**:
-```
-mapExome.py -h
-assembleMTgenome.py -h
-```
-**Usage examples**:
-```
-MToolBox.sh -i test_config.sh -m "-t 20" -a "-t 10 -z 0.6"
-```
-This command will run MToolBox on the set of samples specified within the `test_config.sh` file, setting the number of GSNAP threads 20 (-m "-t 20.."), the minimum nucleotide distance allowed from read end to retain indels to 10 (-a "-t 10") and the heteroplasmy threshold to retain nucleotide variants in the FASTA consensus sequence of 0.6 (-a "-z 0.6"). 
+- *Sam2Fastq.jar* to convert either SAM or BAM files to FASTQ format. This module is included in the ext_tools folder;
+- *mapExome.py* to map reads on RSRS and hg19. It invokes GSNAP;
+- *SortSam.jar*, MarkDuplicates.jar, SamFormatConverter.jar ([PicardTools suite](http://picard.sourceforge.net)) for SAM/BAM manipulation at several stages of the pipeline and elimination of PCR duplicates. These modules are included in the ext_tools folder;
+- *GenomeAnalysisTK.jar* ([GATK suite](https://www.broadinstitute.org/gatk/index.php); PMID: 20644199) for indels realignment. This module is included in the ext_tools folder;
+- *assembleMTgenome.py* to assemble the mitochondrial genome and perform variant calling and heteroplasmy quantification, by invoking:
+    - *mpileup* (samtools)
+    - *mtVariantCaller.py* module;
+    - *VCFoutput.py* to report variants in the VCF file (version 4.0). It invokes the vcf module ([PyVCF](https://githubcom/jamescasbon/PyVCF/) release 0.60);
+    - *mt-classifier.py* for haplogroup prediction;
+    - *variants_functional_annotation.py* for functional annotation;
+    - *prioritization.py* for variant prioritization;
+    - *summary.py* to report statistics about coverage of reconstructed genomes, predicted haplogroups, number of homoplasmic, heteroplasmic and prioritized variants.
