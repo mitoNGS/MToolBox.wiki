@@ -8,6 +8,8 @@ All the following dependencies will be installed by default running the `install
 - Samtools (https://sourceforge.net/projects/samtools/files/samtools/)
 - MUSCLE (http://www.drive5.com/muscle/downloads.htm)
 - ZLIB (http://zlib.net/)
+- GATK (optional, only in case the user may want to run GATK IndelRealigner. https://software.broadinstitute.org/gatk/download/). The user is asked to place the GATK package into the MToolBox/ext_tools folder:
+       `cp GenomeAnalysisTK.jar /path/to/MToolBox/MToolBox/ext_tools/`
 
 ###OTHER FILES REQUIRED
 
