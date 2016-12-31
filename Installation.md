@@ -20,7 +20,7 @@ to get a FULL installation of all the MToolBox dependancies. This may take a whi
 The default Kmer value for GSNAP database generation is 15. 
 However, if you want to change any of the previous versions or parameters when you run the full installation, please specify the following options:
 ```
-./install.sh -g <gsnap_version> <anaconda_version> -z <zlib_version> -m <muscle_file> -s <samtools_version> -k <kmer_to_build_gsnap_db>
+./install.sh -g <gsnap_version> -a <anaconda_version> -z <zlib_version> -m <muscle_file> -s <samtools_version> -k <kmer_to_build_gsnap_db>
 ```
 
 To re-install/update just one of the MToolBox software dependencies, please do:
