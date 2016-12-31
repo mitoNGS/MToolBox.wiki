@@ -1,8 +1,11 @@
 ###CONTACTS AND CITATION
 
 Contacts:
-dome.simone [at] gmail.com ; 
-claudia.calabrese23 [at] gmail.com; 
+
+dome.simone [at] gmail.com
+
+claudia.calabrese23 [at] gmail.com
+
 roberto.preste [at] gmail.com
 
 
