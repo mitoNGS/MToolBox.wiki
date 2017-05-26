@@ -31,4 +31,4 @@ Please note that only one of the supported input types at the time can be used w
 
 **IMPORTANT**: if you want to run again MToolBox in the same folder, it is preferable that you delete all the files produced during the previous execution.
 
-Please, read the [Requiremets] (https://github.com/mitoNGS/MToolBox/wiki/Requirements) page before running MToolBox!
+Please, read the [Requirements](https://github.com/mitoNGS/MToolBox/wiki/Requirements) page before running MToolBox!
