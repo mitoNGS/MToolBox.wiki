@@ -30,3 +30,5 @@ MToolBox.sh -h
 Please note that only one of the supported input types at the time can be used within a single MToolBox run. MToolBox also accepts compressed fastq files (FASTQ.GZ) that are specified as the fastq files with `input_type=fastq`.
 
 **IMPORTANT**: if you want to run again MToolBox in the same folder, it is preferable that you delete all the files produced during the previous execution.
+
+Please, read the [Requiremets] (https://github.com/mitoNGS/MToolBox/wiki/Requirements) page before running MToolBox!
