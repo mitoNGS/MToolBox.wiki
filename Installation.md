@@ -46,7 +46,7 @@ To get the install help:
 ./install.sh -h
 ```
 
-As of 24 October 2014, MToolBox can be also installed on Mac OS X by running:
+As of 24 October 2017, MToolBox can be also installed on Mac OS X by running:
 ```
 ./install.sh -o
 ```
