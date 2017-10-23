@@ -1,12 +1,12 @@
 ###INSTALLATION
 
-**Please note that the current version of the install.sh script is only compatible with Linux distribution**
+**MToolBox is compatible with Linux distributions and Mac OS X**
 
 Add the MToolBox path to your system PATH with the following command:
 ```
 export PATH="/path/to/MToolBox/:$PATH"
 ```
-then, from the MToolBox folder, run the `install.sh` script:
+then, from the MToolBox folder, run the `install.sh` script (for Linux distrib.):
 ```
 ./install.sh
 ```
@@ -45,3 +45,14 @@ To get the install help:
 ```
 ./install.sh -h
 ```
+
+As of 24 October 2014, MToolBox can be also installed on Mac OS X by running:
+```
+./install.sh -o
+```
+for a FULL installation. 
+All other options can be used as previously described, e.g.
+```
+./install.sh -o -g <gsnap_version>
+```
+to change the GSNAP version when installing the full pipeline on Mac OS. 
