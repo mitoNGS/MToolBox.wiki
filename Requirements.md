@@ -1,6 +1,7 @@
 ###SYSTEM REQUIREMENTS
 
-- UNIX-based OS. ***WARNING: MToolBox v.1.0 current installation is only compatible with Linux distributions***
+- UNIX-based OS
+- Mac OS X
 
 All the following dependencies will be installed by default running the `install.sh` script (see the [Installation](https://github.com/robertopreste/MToolBox/wiki/Installation) section):
 - Python 2.7 (www.python.org, provided within the Anaconda distribution, https://www.continuum.io/downloads) 
