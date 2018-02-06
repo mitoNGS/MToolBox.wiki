@@ -11,7 +11,7 @@ All the following dependencies will be installed by default running the `install
 - ZLIB (http://zlib.net/)
 - GATK (optional, only in case the user may want to run GATK IndelRealigner. https://software.broadinstitute.org/gatk/download/). The user is asked to place the GATK package into the `MToolBox/ext_tools` folder:
 
-       `cp GenomeAnalysisTK.jar /path/to/MToolBox/MToolBox/ext_tools/`
+       `mv GenomeAnalysisTK.jar /path/to/MToolBox/MToolBox/ext_tools/`
 
 ###OTHER FILES REQUIRED
 
