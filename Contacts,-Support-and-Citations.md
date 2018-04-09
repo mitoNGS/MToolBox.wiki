@@ -1,5 +1,4 @@
-
-Contacts:
+### Contacts
 
 dome.simone [at] gmail.com
 
@@ -8,7 +7,7 @@ claudia.calabrese23 [at] gmail.com
 roberto.preste [at] gmail.com
 
 
-###If you use MToolBox, please cite:
+### If you use MToolBox, please cite:
 *Calabrese C, Simone D, Diroma MA, Santorsola M, Guttà C, Gasparre G, Picardi E, Pesole G, Attimonelli M*. ```MToolBox: a highly automated pipeline for heteroplasmy annotation and prioritization analysis of human mitochondrial variants in high-throughput sequencing.``` *Bioinformatics*. 2014 Nov 1;30(21):3115-7. doi: 10.1093/bioinformatics/btu483. Epub 2014 Jul 14. PubMed PMID: 25028726; PubMed Central PMCID: PMC4201154.
 
 **If you would like to use also MToolBox GUI, please visit**:
@@ -23,6 +22,6 @@ and refer to:
 
 *Santorsola M, Calabrese C, Girolimetti G, Diroma MA, Gasparre G, Attimonelli M*. ```A multi-parametric workflow for the prioritization of mitochondrial DNA variants of clinical interest```. *Hum Genet*. 2016 Jan;135(1):121-36. doi:10.1007/s00439-015-1615-9. Epub 2015 Nov 30. PubMed PMID: 26621530; PubMed Central PMCID: PMC4698288.
 
-### Get support for MToolBox (command-line version)
+### Need support for MToolBox (command-line version)?
 Please join the MToolBox google group:
 https://groups.google.com/forum/?hl=IT#!forum/mtoolbox-users or open an issue on the MToolBox github page
