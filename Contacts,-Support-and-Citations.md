@@ -23,6 +23,6 @@ and refer to:
 
 *Santorsola M, Calabrese C, Girolimetti G, Diroma MA, Gasparre G, Attimonelli M*. ```A multi-parametric workflow for the prioritization of mitochondrial DNA variants of clinical interest```. *Hum Genet*. 2016 Jan;135(1):121-36. doi:10.1007/s00439-015-1615-9. Epub 2015 Nov 30. PubMed PMID: 26621530; PubMed Central PMCID: PMC4698288.
 
-###Get support for MToolBox (command-line version)
+### Get support for MToolBox (command-line version)
 Please join the MToolBox google group:
-https://groups.google.com/forum/?hl=IT#!forum/mtoolbox-users
+https://groups.google.com/forum/?hl=IT#!forum/mtoolbox-users or open an issue on the MToolBox github page
