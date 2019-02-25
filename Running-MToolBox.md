@@ -1,4 +1,4 @@
-###RUNNING MTOOLBOX
+### RUNNING MTOOLBOX
 
 Add MToolBox to your system PATH with the following command:
 ```
