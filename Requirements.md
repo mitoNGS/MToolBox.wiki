@@ -13,7 +13,7 @@ All the following dependencies will be installed by default running the `install
 
        `mv GenomeAnalysisTK.jar /path/to/MToolBox/MToolBox/ext_tools/`
 
-###OTHER FILES REQUIRED
+### OTHER FILES REQUIRED
 
 By default, MToolBox adopts the RSRS (Reconstructed Sapiens Reference Sequence, PMID: 22482806) as mitochondrial reference genome and hg19 as nuclear reference genome. Alternatively, users can choose to use the rCRS (revised Cambridge Reference Sequence).
 Fasta files of hg19 nuclear genome and mitochondrial DNA used by MToolBox are available at https://sourceforge.net/projects/mtoolbox/ where have been uploaded for users' convenience. However, with the v.1.0 of the pipeline they are now downloaded and installed by default by the `install.sh` MToolBox script, together with the required GSNAP databases.
