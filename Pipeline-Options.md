@@ -1,4 +1,4 @@
-###MTOOLBOX PROGRAMS OPTIONS
+### MTOOLBOX PROGRAMS OPTIONS
 
 Besides the mandatory ```-i``` option, the execution of MToolBox can be fine-tuned by tweaking parameters of the *mapExome.py* and *assembleMTgenome.py* scripts by running MToolBox as follows:
 ```
