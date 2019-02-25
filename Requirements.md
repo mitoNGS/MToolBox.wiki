@@ -1,4 +1,4 @@
-###SYSTEM REQUIREMENTS
+### SYSTEM REQUIREMENTS
 
 - UNIX-based OS
 - Mac OS X
@@ -21,7 +21,7 @@ Fasta files of hg19 nuclear genome and mitochondrial DNA used by MToolBox are av
 The MToolBox folder includes the *MITOMAP_HMTDB_known_indels.vcf* file, containing 127 known indels annotated in MITOMAP and HMTDB and the related *intervals_file.list* used by GATK *GenomeAnalysisTK.jar* module.
 The MToolBox folder also includes 2 tab-separated files, *patho_table.txt* and *sitevar_modified.txt*, containing variant-specific and site-specific information, respectively, used in the annotation step.
 
-###NOTE ON FILE NAMES
+### NOTE ON FILE NAMES
 
 The basename for output folder and files will be parsed from the input filename, for each sample. 
 
