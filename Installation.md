@@ -1,4 +1,4 @@
-###INSTALLATION
+### INSTALLATION
 
 **MToolBox is compatible with Linux distributions and Mac OS X**
 
