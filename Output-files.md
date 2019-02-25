@@ -1,4 +1,4 @@
-###MTOOLBOX OUTPUTS
+### MTOOLBOX OUTPUTS
 
 MToolBox default outputs are:
 - `VCF_file.vcf` contains all the mitochondrial variant positions against RSRS/rCRS and other meta-information. 
