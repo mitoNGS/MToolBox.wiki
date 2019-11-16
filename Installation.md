@@ -1,6 +1,6 @@
 ### INSTALLATION
 
-**MToolBox is compatible with Linux distributions and Mac OS X**
+**MToolBox is compatible with Linux distributions and MacOS**
 
 Add the MToolBox path to your system PATH with the following command:
 ```
@@ -10,7 +10,7 @@ then, from the MToolBox folder, run the `install.sh` script (for Linux distrib.)
 ```
 ./install.sh
 ```
-to get a FULL installation of all the MToolBox dependancies. This may take a while, so please be patient until the full process is successfully completed. We ***STRONGLY*** recommend to use the default versions provided by the install script:
+to get a FULL installation of all the MToolBox dependencies. This may take a while, so please be patient until the full process is successfully completed. We ***STRONGLY*** recommend to use the default versions provided by the install script:
 - GSNAP 2015-12-31.v7 
 - Anaconda distribution 2-2.5.0
 - Zlib version 1.2.8
@@ -46,7 +46,7 @@ To get the install help:
 ./install.sh -h
 ```
 
-As of 24 October 2017, MToolBox can be also installed on Mac OS X by running:
+As of 24 October 2017, MToolBox can be also installed on MacOS by running:
 ```
 ./install.sh -o
 ```
@@ -55,4 +55,4 @@ All other options can be used as previously described, e.g.
 ```
 ./install.sh -o -g <gsnap_version>
 ```
-to change the GSNAP version when installing the full pipeline on Mac OS. 
+to change the GSNAP version when installing the full pipeline on MacOS. 
